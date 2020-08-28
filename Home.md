@@ -17,6 +17,18 @@ a.	https://umkc.box.com/s/y3niwfccpumnzbkyunwyznngb1xtd7a6
 ## Workflow:
 
 **Step 1:**
+Screenshot of the GitHub repository 
+
+**Step 2:**
+Screen shots of code and Data analysis tasks
+
+**Step 3:** 
+Include the video (url of your YouTube video) of all the tasks that you have performed in the wiki page 
+
+**Step 4:**
+Complete the Feedback form 
+
+
 
 • First we needed to create an IAM User in our AWS Account.
 And we did and here is screenshoot of user created.
