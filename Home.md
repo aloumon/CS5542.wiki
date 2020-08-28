@@ -1,29 +1,18 @@
-[Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_10)# Creating  AWS Lambda 
 
 Team Lab Details:
 
-**Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
 
-**Claude Aloumon https://github.com/aloumon/CS5551-ASE**
+**Claude Aloumon https://github.com/aloumon/CS5542**
 
 ### Requirements:
 
-Create AWS User.
+1.	Download the Data from the following link into your google drive.
+a.	https://umkc.box.com/s/y3niwfccpumnzbkyunwyznngb1xtd7a6 
+2.	Mount the google drive to Google Colab notebook and read the data using python Pandas library.
+3.	Perform 3 data analysis tasks on the data.  
+4.	Create the Github repository.
+5.	Save the Colab notebook in your Github repository. 
 
-https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html
-
-Install aws cli.
-
-https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
-
-Configure aws cli.
-
-https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html
-
-
-(Optional) Create the AWS serverless backend following below steps.
-
-https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html
 
 ## Workflow:
 
