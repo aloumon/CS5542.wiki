@@ -23,6 +23,9 @@ Screenshot of the GitHub repository
 Screen shots of code and Data analysis tasks
 ![image](https://user-images.githubusercontent.com/60244009/91620793-97b67d80-e956-11ea-8b65-b3c4c751a3c2.png)
 
+![image](https://user-images.githubusercontent.com/60244009/91620871-d4827480-e956-11ea-9574-ac8cd6d7403b.png)
+
+
 **Step 3:** 
 Include the video (url of your YouTube video) of all the tasks that you have performed in the wiki page 
 
