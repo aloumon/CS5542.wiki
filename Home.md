@@ -36,11 +36,11 @@ Include the video (url of your YouTube video) of all the tasks that you have per
 
 For video check this link below:
 
-[Click Here ](https://www.youtube.com/watch?v=WP7FQC7uP0w&feature=youtu.be)
+[Click Here ](https://www.youtube.com/watch?v=aUHLLg-wYkI)
 
 
 
 
 ### **Step 4 feedback form:**
 
-In conclusion, we were able to do the ICP with the help of the instructor. and learn how to create Github account.
+In conclusion, we were able to do the ICP with the help of the instructor and we did  learn how to create Github account.
